@@ -60,7 +60,7 @@ function NobetciEczaneler() {
     setError(null)
 
     const semtURL = semtDuzenle(semt)
-    const apiUrl = `http://gokhanaltun.com/api/eczaneapi.php?semt=${encodeURIComponent(semtURL)}`
+    const apiUrl = `https://gokhanaltun.com/api/eczaneapi.php?semt=${encodeURIComponent(semtURL)}`
 
     try {
       const response = await fetch(apiUrl)
