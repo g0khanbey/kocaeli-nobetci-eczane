@@ -3,6 +3,8 @@
 Bu proje, **Kocaeli** bölgesindeki **nöbetçi eczaneleri** hızlı ve kolay bir şekilde listelemek için geliştirilmiştir.  
 **React + TypeScript** kullanılarak hazırlanmış frontend arayüzü ve **PHP tabanlı API** kullanılarak veri çekimi yapılmaktadır.
 
+https://kocaeli-nobetci-eczane.vercel.app
+
 <br/>
 
 ## 🚀 Özellikler
