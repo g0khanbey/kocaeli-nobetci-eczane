@@ -35,7 +35,7 @@ function getNobetciEczaneler($semt) {
         }
     }
 
-    $url = 'https://www.eczaneler.gen.tr/nobetci-kocaeli-' . $semtUrl;
+    $url = 'https://eczaneler.gen.tr/nobetci-kocaeli-' . $semtUrl;
     $ch = curl_init();
 
     curl_setopt_array($ch, [
