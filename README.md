@@ -6,9 +6,11 @@ Bu proje, **Kocaeli** bölgesindeki **nöbetçi eczaneleri** hızlı ve kolay bi
 https://kocaeli-nobetci-eczane.vercel.app
 
 <br/>
+
 ## 📸 Ekran Görüntüsü
-> *![image](https://github.com/user-attachments/assets/bebd7423-cd2f-43f1-8b4a-d72e6d959e94)
-*
+
+![Kocaeli Nöbetçi Eczane ekran görüntüsü](https://github.com/user-attachments/assets/bebd7423-cd2f-43f1-8b4a-d72e6d959e94)
+
 <br/>
 ## 🚀 Özellikler
 - İlçe seçimi yaparak anlık nöbetçi eczane listesi çekilir.
